@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Location d'Engins BTP à Abidjan — Devis Rapide</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --border: #e2e8f0;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* En-tête / Hero */
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 28px 0 36px;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+      letter-spacing: 0.3px;
+    }
+
+    header h1 {
+      font-size: 1.65rem;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 0.98rem;
+      margin-bottom: 22px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 24px;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      width: 100%;
+      max-width: 340px;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-primary:active {
+      background: var(--accent-dark);
+    }
+
+    .reassurance {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+
+    /* Sections */
+    section {
+      padding: 28px 0;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    /* Grille engins */
+    .engins-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .engin-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 12px;
+      text-align: left;
+    }
+
+    .engin-card strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    .engin-card span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Étapes */
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 800;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+
+    .step strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    .step p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Formulaire */
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 16px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+    }
+
+    .btn-whatsapp {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #ffffff;
+      border: none;
+      padding: 15px 20px;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-whatsapp:active {
+      background: var(--whatsapp-dark);
+    }
+
+    .form-note {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* FAQ */
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      margin-bottom: 10px;
+    }
+
+    .faq-item strong {
+      display: block;
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+
+    .faq-item p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 36px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">Abidjan &amp; Environs • Mise en relation BTP</div>
+      <h1>Besoin d'un engin BTP disponible ? Devis ciblé sous 24h.</h1>
+      <p>Pelles hydrauliques, bulldozers, compacteurs, niveleuses, chargeuses et camions-bennes. Gagnez du temps sur la recherche de matériel fiable pour votre chantier.</p>
+      <a href="#demande" class="btn-primary">Demander un engin maintenant</a>
+      <div class="reassurance">Qualification rapide • Sans engagement • Réponse par WhatsApp</div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Catalogue -->
+    <section>
+      <h2>Engins disponibles sur demande</h2>
+      <div class="engins-grid">
+        <div class="engin-card">
+          <strong>Pelle hydraulique</strong>
+          <span>Terrassement, fouilles, démolition</span>
+        </div>
+        <div class="engin-card">
+          <strong>Bulldozer</strong>
+          <span>Décapage, poussage, nivellement</span>
+        </div>
+        <div class="engin-card">
+          <strong>Compacteur</strong>
+          <span>Compactage de sols et voiries</span>
+        </div>
+        <div class="engin-card">
+          <strong>Niveleuse</strong>
+          <span>Profilage et finition de routes</span>
+        </div>
+        <div class="engin-card">
+          <strong>Chargeuse</strong>
+          <span>Chargement matériaux et gravats</span>
+        </div>
+        <div class="engin-card">
+          <strong>Camion-benne</strong>
+          <span>Transport terre, sable, gravier</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Étapes -->
+    <section>
+      <h2>Comment ça marche ?</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div>
+            <strong>Vous précisez votre besoin</strong>
+            <p>Indiquez l'engin, la commune, la durée et l'accès chantier ci-dessous.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div>
+            <strong>Vérification des disponibilités</strong>
+            <p>Nous consultons des loueurs fiables avec des engins réellement opérationnels.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div>
+            <strong>Proposition claire &amp; mise en route</strong>
+            <p>Vous recevez les conditions (transport, chauffeur, carburant, acompte) avant tout engagement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formulaire de qualification -->
+    <section id="demande">
+      <div class="form-card">
+        <h2>Décrire votre besoin chantier</h2>
+        <form id="leadForm">
+          <div class="form-group">
+            <label for="nom">Nom / Entreprise *</label>
+            <input type="text" id="nom" required placeholder="Ex. Koné BTP / M. Kouadio" />
+          </div>
+
+          <div class="form-group">
+            <label for="profil">Vous êtes *</label>
+            <select id="profil" required>
+              <option value="Entreprise BTP / Promoteur">Entreprise BTP / Promoteur</option>
+              <option value="Chef de chantier / Maître d'œuvre">Chef de chantier / Maître d'œuvre</option>
+              <option value="Particulier avec projet">Particulier avec projet</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="engin">Type d'engin recherché *</label>
+            <select id="engin" required>
+              <option value="Pelle hydraulique">Pelle hydraulique</option>
+              <option value="Bulldozer">Bulldozer</option>
+              <option value="Compacteur">Compacteur</option>
+              <option value="Niveleuse">Niveleuse</option>
+              <option value="Chargeuse">Chargeuse</option>
+              <option value="Camion-benne">Camion-benne</option>
+              <option value="Autre engin BTP">Autre engin BTP</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="zone">Commune / Quartier &amp; accès porte-char *</label>
+            <input type="text" id="zone" required placeholder="Ex. Cocody Angré — voie praticable" />
+          </div>
+
+          <div class="form-group">
+            <label for="duree">Durée ou volume estimé *</label>
+            <input type="text" id="duree" required placeholder="Ex. 10 jours / 2 semaines / 1 mois" />
+          </div>
+
+          <div class="form-group">
+            <label for="formule">Chauffeur &amp; Carburant *</label>
+            <select id="formule" required>
+              <option value="Avec chauffeur, sans carburant">Avec chauffeur, sans carburant</option>
+              <option value="Tout compris (chauffeur + carburant)">Tout compris (chauffeur + carburant)</option>
+              <option value="Location sec (sans chauffeur)">Location sec (sans chauffeur)</option>
+              <option value="À préciser ensemble">À préciser ensemble</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Date de démarrage souhaitée *</label>
+            <input type="date" id="date" required />
+          </div>
+
+          <div class="form-group">
+            <label for="details">Précisions (tonnage, travaux à faire...)</label>
+            <textarea id="details" rows="2" placeholder="Optionnel : ex. pelle 20t pour fondation"></textarea>
+          </div>
+
+          <button type="submit" class="btn-whatsapp">
+            Envoyer ma demande sur WhatsApp
+          </button>
+          <p class="form-note">Tarif établi selon la durée, la zone, le transport et la disponibilité réelle.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section>
+      <h2>Questions fréquentes</h2>
+      <div class="faq-item">
+        <strong>Quelles zones couvrez-vous ?</strong>
+        <p>Principalement Abidjan et sa périphérie (Abobo, Cocody, Yopougon, Bingerville, Anyama, Songon, Grand-Bassam). Possibilité à l'intérieur sur étude.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Le transport (porte-char) est-il inclus ?</strong>
+        <p>Le coût d'acheminement dépend de la distance et de l'état de la voie d'accès. Il est toujours précisé clairement dans la proposition.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>Service de mise en relation — Engins BTP Abidjan</strong></p>
+    <p>© 2026 — Tous droits réservés</p>
+  </footer>
+
+  <script>
+    document.getElementById("leadForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      // ⚠️ REMPLACEZ CE NUMÉRO PAR VOTRE NUMÉRO WHATSAPP (avec indicatif 225, sans + ni espaces)
+      const whatsappNumber = "2250710070864";
+
+      const nom = document.getElementById("nom").value.trim();
+      const profil = document.getElementById("profil").value;
+      const engin = document.getElementById("engin").value;
+      const zone = document.getElementById("zone").value.trim();
+      const duree = document.getElementById("duree").value.trim();
+      const formule = document.getElementById("formule").value;
+      const date = document.getElementById("date").value;
+      const details = document.getElementById("details").value.trim();
+
+      const message =
+        `Bonjour, je souhaite un devis pour une location d'engin BTP :\n\n` +
+        `• Nom / Entreprise : ${nom}\n` +
+        `• Profil : ${profil}\n` +
+        `• Engin : ${engin}\n` +
+        `• Zone & accès : ${zone}\n` +
+        `• Durée / volume : ${duree}\n` +
+        `• Formule : ${formule}\n` +
+        `• Démarrage souhaité : ${date}` +
+        (details ? `\n• Précisions : ${details}` : "");
+
+      const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    });
+  </script>
+
+</body>
+</html>
