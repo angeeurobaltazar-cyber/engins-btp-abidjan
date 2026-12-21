@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devenir Partenaire Loueur — Engins BTP Abidjan</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --border: #e2e8f0;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* En-tête */
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 28px 0 36px;
+      text-align: center;
+      border-bottom: 4px solid var(--accent);
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      color: #fcd34d;
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      line-height: 1.25;
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+      margin-bottom: 22px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #0f172a;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 14px 24px;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .btn-primary:active {
+      background: var(--accent-dark);
+    }
+
+    /* Sections */
+    section {
+      padding: 26px 0;
+    }
+
+    h2 {
+      font-size: 1.22rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .benefits {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .benefit-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+    }
+
+    .benefit-card strong {
+      display: block;
+      font-size: 0.95rem;
+      margin-bottom: 3px;
+    }
+
+    .benefit-card p {
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Formulaire partenaire */
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 16px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+    }
+
+    .btn-whatsapp {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #ffffff;
+      border: none;
+      padding: 15px 20px;
+      border-radius: var(--radius);
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-whatsapp:active {
+      background: var(--whatsapp-dark);
+    }
+
+    .form-note {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px 36px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">Espace Propriétaires &amp; Loueurs • Abidjan</div>
+      <h1>Rentabilisez vos engins BTP avec des demandes déjà filtrées.</h1>
+      <p>Nous qualifions chaque besoin (engin, durée, zone, accès, capacité de paiement) avant de vous le transmettre. Moins de temps perdu, plus de chantiers sérieux.</p>
+      <a href="#inscription" class="btn-primary">Proposer mon parc d'engins</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section>
+      <h2>Pourquoi travailler avec nous ?</h2>
+      <div class="benefits">
+        <div class="benefit-card">
+          <strong>Zéro curieux</strong>
+          <p>Chaque demande est vérifiée sur 8 critères (besoin réel, zone, accès porte-char, durée, budget).</p>
+        </div>
+        <div class="benefit-card">
+          <strong>Gain de temps commercial</strong>
+          <p>Vous recevez une fiche prête sur WhatsApp. Vous confirmez uniquement la disponibilité et vos conditions.</p>
+        </div>
+        <div class="benefit-card">
+          <strong>Partenariat transparent</strong>
+          <p>Accord clair dès le départ (commission ou forfait par dossier conclu). Aucun frais fixe pour référencer vos engins.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscription">
+      <div class="form-card">
+        <h2>Référencer votre parc</h2>
+        <form id="partnerForm">
+          <div class="form-group">
+            <label for="nom">Nom / Société de location *</label>
+            <input type="text" id="nom" required placeholder="Ex. Parc Koné BTP" />
+          </div>
+
+          <div class="form-group">
+            <label for="ville">Zone de base &amp; secteurs couverts *</label>
+            <input type="text" id="ville" required placeholder="Ex. Abobo, Cocody, Yopougon, Bingerville" />
+          </div>
+
+          <div class="form-group">
+            <label for="engins">Engins disponibles (type et nombre) *</label>
+            <textarea id="engins" rows="2" required placeholder="Ex. 2 pelles 20t, 1 compacteur, 1 chargeuse"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="transport">Disposez-vous d'un porte-char ? *</label>
+            <select id="transport" required>
+              <option value="Oui, transport inclus possible">Oui, transport inclus possible</option>
+              <option value="Non, à la charge du client / prestataire">Non, à la charge du client / prestataire</option>
+              <option value="Selon la distance">Selon la distance</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="formule">Conditions habituelles *</label>
+            <select id="formule" required>
+              <option value="Avec chauffeur, sans carburant">Avec chauffeur, sans carburant</option>
+              <option value="Tout compris (chauffeur + carburant)">Tout compris (chauffeur + carburant)</option>
+              <option value="Location sec possible">Location sec possible</option>
+              <option value="À définir au cas par cas">À définir au cas par cas</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="dispo">Disponibilité actuelle *</label>
+            <select id="dispo" required>
+              <option value="Engins disponibles immédiatement">Engins disponibles immédiatement</option>
+              <option value="Disponibles sous quelques jours">Disponibles sous quelques jours</option>
+              <option value="Selon planning / sur réservation">Selon planning / sur réservation</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-whatsapp">
+            Envoyer ma fiche partenaire sur WhatsApp
+          </button>
+          <p class="form-note">Nous vous recontactons sous 24h pour valider les conditions de mise en relation.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><strong>Réseau Partenaires — Engins BTP Abidjan</strong></p>
+    <p>© 2026 — Tous droits réservés</p>
+  </footer>
+
+  <script>
+    document.getElementById("partnerForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      // ⚠️ REMPLACEZ CE NUMÉRO PAR VOTRE NUMÉRO WHATSAPP (sans + ni espaces)
+      const whatsappNumber = "2250700000000";
+
+      const nom = document.getElementById("nom").value.trim();
+      const ville = document.getElementById("ville").value.trim();
+      const engins = document.getElementById("engins").value.trim();
+      const transport = document.getElementById("transport").value;
+      const formule = document.getElementById("formule").value;
+      const dispo = document.getElementById("dispo").value;
+
+      const message =
+        `Bonjour, je souhaite devenir partenaire loueur d'engins BTP :\n\n` +
+        `• Société / Nom : ${nom}\n` +
+        `• Zones couvertes : ${ville}\n` +
+        `• Parc disponible : ${engins}\n` +
+        `• Porte-char : ${transport}\n` +
+        `• Formule : ${formule}\n` +
+        `• Disponibilité : ${dispo}`;
+
+      const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    });
+  </script>
+
+</body>
+</html>
