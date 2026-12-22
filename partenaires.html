@@ -290,6 +290,46 @@
   <script>
     document.getElementById("partnerForm").addEventListener("submit", function (e) {
       e.preventDefault();
+<!-- Formulaire d'inscription Partenaires / Loueurs B2B -->
+<section id="inscription-partenaire" style="max-width: 600px; margin: 30px auto; padding: 20px; background: #f8f9fa; border-radius: 10px; font-family: Arial, sans-serif; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
+  <h2 style="text-align: center; color: #1a202c; margin-bottom: 10px;">Devenir partenaire loueur</h2>
+  <p style="text-align: center; color: #4a5568; font-size: 14px; margin-bottom: 20px;">
+    Référencez vos engins disponibles et recevez des demandes de location qualifiées à Abidjan et en Côte d'Ivoire.
+  </p>
+
+  <form action="https://formspree.io/f/VOTRE_ID_FORMSPREE" method="POST" style="display: flex; flex-direction: column; gap: 12px;">
+    <input type="hidden" name="type_formulaire" value="Inscription Loueur Partenaire">
+
+    <div>
+      <label style="font-weight: bold; font-size: 14px; color: #2d3748;">Société / Nom du propriétaire *</label>
+      <input type="text" name="societe_loueur" required placeholder="Ex : Location Engins Lagunes" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div>
+      <label style="font-weight: bold; font-size: 14px; color: #2d3748;">Téléphone / WhatsApp *</label>
+      <input type="tel" name="telephone" required placeholder="Ex : +225 07 00 00 00 00" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div>
+      <label style="font-weight: bold; font-size: 14px; color: #2d3748;">Catégories d'engins disponibles *</label>
+      <input type="text" name="categories_engins" required placeholder="Ex : 2 pelles hydrauliques, 1 camion-benne" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div>
+      <label style="font-weight: bold; font-size: 14px; color: #2d3748;">Zone de stationnement / couverture *</label>
+      <input type="text" name="zone_parc" required placeholder="Ex : Yopougon, Grand Abidjan" style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;">
+    </div>
+
+    <div>
+      <label style="font-weight: bold; font-size: 14px; color: #2d3748;">Conditions (avec chauffeur, maintenance, tarif indicatif)</label>
+      <textarea name="conditions" rows="3" placeholder="Précisez vos disponibilités, documents à jour, etc." style="width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #cbd5e0; border-radius: 6px; box-sizing: border-box;"></textarea>
+    </div>
+
+    <button type="submit" style="background: #1a202c; color: #ffffff; font-weight: bold; padding: 12px; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; margin-top: 5px;">
+      Soumettre mon parc d'engins
+    </button>
+  </form>
+</section>
 
       // ⚠️ REMPLACEZ CE NUMÉRO PAR VOTRE NUMÉRO WHATSAPP (sans + ni espaces)
       const whatsappNumber = "2250710070864";
